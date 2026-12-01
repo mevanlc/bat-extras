@@ -176,7 +176,7 @@ will_minify() {
 		[[ "$OPT_MINIFY" =~ ^all($|\+.*) ]]
 		return $? ;;
 	unsafe)
-		[[ "$OPT_MINIFY" =~ ^.*+unsafe(\+.*)*$ ]]
+		[[ "$OPT_MINIFY" =~ ^.*\+unsafe(\+.*)*$ ]]
 		return $? ;;
 	lib)
 		[[ "$OPT_MINIFY" =~ ^lib($|\+.*) ]]
